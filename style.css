@@ -1,0 +1,86 @@
+/* Centra la tarjeta en el medio de la pantalla con tu fondo */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-image: url('Oceano.jpg'); /* Tu imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Le da la estructura e integra el recuadro flotante oscuro */
+.tarjeta {
+    background: rgba(15, 23, 42, 0.6); /* Fondo oscuro transparente */
+    backdrop-filter: blur(8px); /* Borrosidad ligera de fondo */
+    -webkit-backdrop-filter: blur(8px);
+    padding: 30px;
+    width: 380px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Hace que tu foto sea redonda y de tamaño correcto */
+.perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Ajustes de textos */
+.tarjeta h1 {
+    font-size: 1.5rem;
+    margin: 10px 0 5px 0;
+}
+
+.tarjeta h1 sup {
+    font-size: 1rem;
+    color: #cbd5e1;
+}
+
+.tarjeta h2 {
+    font-size: 1rem;
+    font-weight: normal;
+    margin: 0 0 5px 0;
+    color: #94a3b8;
+}
+
+/* Alinea las habilidades en una fila horizontal */
+.habilidades {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.habilidades li {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Alinea los iconos de tus redes sociales abajo en horizontal */
+.redes {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.redes a {
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+}
